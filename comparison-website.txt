@@ -1,0 +1,26 @@
+comparison-website/
+
+ 
+index.html
+Main page
+
+ 
+css/
+
+ 
+style.css
+
+ 
+js/
+
+ 
+script.js
+
+ 
+assets/
+
+ 
+images/
+
+ 
+icons/
